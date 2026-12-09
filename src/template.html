@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PROJECT ARGON // GEMINI — 2K/21:9 Adaptive 60fps Audio-Reactive Wallpaper</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23564EB8'/%3E%3Cpath d='M16 3L19.4 12.6L29 16L19.4 19.4L16 29L12.6 19.4L3 16L12.6 12.6Z' fill='%231FB6F0'/%3E%3Ccircle cx='16' cy='16' r='3' fill='%23DE4EC8'/%3E%3C/svg%3E" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #F4F1EC;
+      user-select: none;
+      -webkit-user-select: none;
+      color-scheme: light dark;
+    }
+    .stage {
+      position: fixed;
+      inset: 0;
+      width: 100vw;
+      height: 100vh;
+      content-visibility: auto;
+      contain-intrinsic-size: 3440px 1440px;
+      background: #F4F1EC;
+    }
+    canvas#wp {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center center;
+      outline: none;
+    }
+  </style>
+</head>
+<body>
+  <main class="stage" id="wallpaper-stage">
+    <canvas id="wp" width="3440" height="1440" tabindex="0" role="img" aria-label="PROJECT ARGON GEMINI 2K and 21:9 adaptive audio-reactive Constructivist wallpaper"></canvas>
+  </main>
+  <script>
+(() => {
+  "use strict";
+/*__BUNDLE_JS__*/
+  bootArgonWallpaper("__CHAR_DATA_URI__");
+})();
+  </script>
+</body>
+</html>

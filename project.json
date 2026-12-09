@@ -1,0 +1,113 @@
+{
+  "contentrating": "Everyone",
+  "description": "PROJECT ARGON // GEMINI — 2K/21:9 自适应 60fps 零依赖 HTML5 Canvas 2D 音乐律动构成主义动态壁纸\n改编自 @高锰酸猫（h5-wallpapers, CC BY-NC 4.0）与 @ZipZipPipe 形象设定，现已统一升级至 OPUS 5.5 同款引擎架构。\n\n✦ 核心升级\n• 日/夜双主题自由切换：Daylight 典藏暖白美术纸（#F4F1EC） / Nocturne 深空电弧夜幕（#0B0E1D）\n• 原生 3440×1440 (21:9) + 2560×1440 (16:9 2K) / 32:9 全屏无缝自适应（彻底移除 16:9 上下黑边）\n• 统一 128-bin 立体声实时音频引擎：低音量自适应 AGC + WASAPI 底噪门控（静音零抽动、弱音量即刻唤醒）\n  - 焊枪电弧闪电 + 旋转菱形冲击波 + 96 线极坐标星盘声波冠 + 蓝紫共鸣盘底鼓涟漪\n  - 36 段对数峰值保持频谱仪 + 立体声李萨如相位示波器 + 实时电弧波形 + 右侧双声道 L/R 竖柱 + 可选 74 段底部地平线频谱\n• 实时声学与物理遥测：ARC 电弧高压 (9.42 kV → 22+ kV)、SPL 声压 (dB)、主峰频点 (PEAK HZ)\n• 2.5D 视窗鼠标视差（0.0–2.0 可调）与可选 45° 语义反色幕布（默认关闭，内置人脸保护隔离层绝不斜切人脸）\n\n━━━━━━━━━━━━━━\nZero-dependency single-file HTML5 Canvas 2D audio-reactive Constructivist wallpaper (native 3440×1440 21:9 & full-bleed 2560×1440 16:9 2K, 60fps).\nFeatures Daylight & Nocturne themes, unified 128-bin stereo FFT audio engine with WASAPI noise gate & AGC, 96-ray polar astrolabe, plasma welding arcs, Lissajous/waveform scopes, 2.5D mouse parallax, and optional face-protected 45° semantic inversion sweep.\n\n✦ 致谢 / Credits (CC BY-NC 4.0)\n• Original Concept & Code: @高锰酸猫 (https://github.com/ricedebucat-glitch/h5-wallpapers)\n• Character Design: @ZipZipPipe\n• 2K/21:9 Audio-Reactive & Dual-Theme Adaptation: wanli3300 × Gemini 4 Neon (Antigravity)\n• Non-commercial fan artwork (CC BY-NC 4.0), not affiliated with Google.\n\nGitHub 开源与在线预览 / Source & Live Demo:\nhttps://github.com/wanli3300/argon-gemini-wallpaper\n姊妹篇 / Sister Edition (OPUS 5.5 // CLAUDE): https://steamcommunity.com/sharedfiles/filedetails/?id=3853321008",
+  "file": "index.html",
+  "general": {
+    "audioprocessing": true,
+    "properties": {
+      "theme_mode": {
+        "index": 0,
+        "options": [
+          {
+            "label": "Daylight 典藏暖白纸底",
+            "value": "day"
+          },
+          {
+            "label": "Nocturne 深空电弧夜幕",
+            "value": "noc"
+          }
+        ],
+        "order": 100,
+        "text": "主题配色 / Theme Palette",
+        "type": "combo",
+        "value": "day"
+      },
+      "audio_sensitivity": {
+        "fraction": true,
+        "index": 1,
+        "max": 3.0,
+        "min": 0.2,
+        "order": 101,
+        "precision": 2,
+        "step": 0.05,
+        "text": "音乐律动灵敏度 / Audio Sensitivity",
+        "type": "slider",
+        "value": 1.25
+      },
+      "animation_speed": {
+        "fraction": true,
+        "index": 2,
+        "max": 2.5,
+        "min": 0.2,
+        "order": 102,
+        "precision": 2,
+        "step": 0.05,
+        "text": "基础动画速率 / Base Motion Speed",
+        "type": "slider",
+        "value": 1.0
+      },
+      "parallax_strength": {
+        "fraction": true,
+        "index": 3,
+        "max": 2.0,
+        "min": 0.0,
+        "order": 103,
+        "precision": 2,
+        "step": 0.05,
+        "text": "鼠标视差强度 / Mouse Parallax",
+        "type": "slider",
+        "value": 1.0
+      },
+      "paper_grain": {
+        "fraction": true,
+        "index": 4,
+        "max": 1.5,
+        "min": 0.0,
+        "order": 104,
+        "precision": 2,
+        "step": 0.05,
+        "text": "美术纸颗粒强度 / Paper Grain",
+        "type": "slider",
+        "value": 0.75
+      },
+      "show_masks": {
+        "index": 5,
+        "order": 105,
+        "text": "前景负空间白块 / Negative-Space Masks",
+        "type": "bool",
+        "value": true
+      },
+      "show_horizon_wave": {
+        "index": 6,
+        "order": 106,
+        "text": "底部 74 段电弧频谱条 / Bottom Horizon Wave",
+        "type": "bool",
+        "value": false
+      },
+      "inversion_sweep": {
+        "index": 7,
+        "order": 107,
+        "text": "周期 45° 语义反色幕布 / 45° Inversion Sweep",
+        "type": "bool",
+        "value": false
+      },
+      "show_clock": {
+        "index": 8,
+        "order": 108,
+        "text": "左上角实时时钟 / Live Clock",
+        "type": "bool",
+        "value": true
+      }
+    },
+    "supportsaudioprocessing": true
+  },
+  "preview": "preview.jpg",
+  "schemecolor": "0.122 0.714 0.941",
+  "supportsaudioprocessing": true,
+  "tags": [
+    "Anime"
+  ],
+  "title": "【PROJECT ARGON】GEMINI 音乐律动壁纸 2K/21:9 自适应 60fps (2560/3440)",
+  "type": "web",
+  "version": 4
+}
