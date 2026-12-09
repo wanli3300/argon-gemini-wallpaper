@@ -1,0 +1,11 @@
+# Local large renders & OS noise
+dist/
+*.mp4
+*.mov
+*.wav
+*.bin
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+.vscode/
