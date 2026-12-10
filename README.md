@@ -6,6 +6,7 @@
 
 [![Live Daylight Preview](https://img.shields.io/badge/Live%20Demo-Daylight%20Paper-00C2FF?style=for-the-badge)](https://wanli3300.github.io/argon-gemini-wallpaper/?demo=1)
 [![Live Nocturne Preview](https://img.shields.io/badge/Live%20Demo-Nocturne%20Arc-FF45B5?style=for-the-badge)](https://wanli3300.github.io/argon-gemini-wallpaper/?theme=noc&demo=1)
+[![Steam Workshop](https://img.shields.io/badge/Steam%20Workshop-3853672515-171A21?style=for-the-badge&logo=steam)](https://steamcommunity.com/sharedfiles/filedetails/?id=3853672515)
 [![License CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-4D43B8?style=for-the-badge)](LICENSE)
 
 <p align="center">
@@ -77,7 +78,7 @@
 
 ## Wallpaper Engine 订阅与自定义属性
 
-- **Steam 创意工坊**：即将上线（发布后将在此更新直链）
+- **Steam 创意工坊一键订阅**：https://steamcommunity.com/sharedfiles/filedetails/?id=3853672515（`ID: 3853672515`）
 - **本地加载**：下载本仓库，在 Wallpaper Engine 中选择 **打开壁纸 → 打开离线壁纸**，指向根目录的 `index.html` 或导入包含 `project.json` 的文件夹即可。
 
 支持 9 项可视化属性实时调节：

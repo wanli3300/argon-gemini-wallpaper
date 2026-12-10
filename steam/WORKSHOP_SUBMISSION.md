@@ -22,7 +22,7 @@
 ━━━━━━━━━━━━━━
 ▸ 分辨率：2560×1440 (16:9) / 3440×1440 (21:9) / 32:9 全幅自适应 · 60fps
 ▸ 开源地址 / 在线预览：https://github.com/wanli3300/argon-gemini-wallpaper
-▸ Steam 创意工坊：待发布后填入（搜索【PROJECT ARGON】GEMINI）
+▸ Steam 创意工坊：https://steamcommunity.com/sharedfiles/filedetails/?id=3853672515 （搜索【PROJECT ARGON】GEMINI）
 ▸ 同系列姊妹篇（OPUS 5.5 // CLAUDE）：https://github.com/wanli3300/opus-5-5-claude-wallpaper
 ▸ BGM：Helios — Scott Buckley (CC-BY 4.0)
 ```
@@ -46,7 +46,7 @@
 • 夜间深靛：https://wanli3300.github.io/argon-gemini-wallpaper/?theme=noc&demo=1
 
 GitHub 源码（CC BY-NC 4.0）：https://github.com/wanli3300/argon-gemini-wallpaper
-Steam 创意工坊订阅：（填入 Steam ID 链接）
+Steam 创意工坊订阅：https://steamcommunity.com/sharedfiles/filedetails/?id=3853672515
 
 ⌨ 快捷操作：T 切换日/夜主题｜I 开关 45° 双极扫幕｜H 开关底部电弧频谱｜M 开关前景遮罩｜Space 触发电弧放电
 同系列姊妹篇《OPUS 5.5 // CLAUDE》创意工坊：https://steamcommunity.com/sharedfiles/filedetails/?id=3853321008
